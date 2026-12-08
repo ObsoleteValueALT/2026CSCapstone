@@ -9,7 +9,7 @@
     font-size: 25px;
     padding: 12px;
     border: none;
-    
+    text-decoration:solid;
     border-radius: 5px;
     cursor: pointer;
     
@@ -18,7 +18,7 @@
 
 .dr_btn:hover {
     color: #FFFF00;
-    }
+}
 
 
 .glow {
@@ -27,15 +27,33 @@
     -webkit-animation: glow 1s ease-in-out infinite alternate;
     -moz-animation: glow 1s ease-in-out infinite alternate;
     animation: glow 2s ease-in-out infinite alternate;
-    }
+}
+
+
+.glow:hover {
+    color: #fff000;
+    text-align: center;
+    -webkit-animation: glow_bright 1s ease-in-out infinite alternate;
+    -moz-animation: glow_bright 1s ease-in-out infinite alternate;
+    animation: glow_bright 1s ease-in-out infinite alternate;
+}
 
 @keyframes glow {
-from {
-    text-shadow: 0 0 10px #fff, 0 0 20px #fff, 0 0 30px #ffffff3c, 0 0 40px #ffffff3c, 0 0 50px #ffffff3c, 0 0 60px #ffffff3c, 0 0 70px #ffffff3c;
+    from {
+        text-shadow: 0 0 10px #fff, 0 0 20px #fff, 0 0 30px #ffffff3c, 0 0 40px #ffffff3c, 0 0 50px #ffffff3c, 0 0 60px #ffffff3c, 0 0 70px #ffffff3c;
+    }
+    to {
+        text-shadow: 0 0 20px #fff, 0 0 30px #ffffff, 0 0 40px #ffffff74, 0 0 50px #ffffff74, 0 0 60px #ffffff74, 0 0 70px #ffffff74, 0 0 80px #ffffff74;
+    }
 }
-to {
-    text-shadow: 0 0 20px #fff, 0 0 30px #ffffff, 0 0 40px #ffffff74, 0 0 50px #ffffff74, 0 0 60px #ffffff74, 0 0 70px #ffffff74, 0 0 80px #ffffff74;
-}
+
+@keyframes glow_bright {
+    from {
+        text-shadow: 0 0 20px #fff, 0 0 30px #fff, 0 0 40px #ffffff3c, 0 0 50px #ffffff3c, 0 0 60px #ffffff3c, 0 0 70px #ffffff3c, 0 0 80px #ffffff3c;
+    }
+    to {
+        text-shadow: 0 0 30px #fff, 0 0 40px #ffffff, 0 0 50px #ffffff74, 0 0 60px #ffffff74, 0 0 70px #ffffff74, 0 0 80px #ffffff74, 0 0 90px #ffffff74;
+    }
 }
 
 
