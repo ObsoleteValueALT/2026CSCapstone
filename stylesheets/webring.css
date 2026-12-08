@@ -57,6 +57,7 @@ hr {
     overflow: visible;
     text-align: center;
     width: 100%;
+    
 }
 
 hr::after {
@@ -97,6 +98,8 @@ audio {
 
 .btn:hover {
     color: #DDDDDD;
+    background-color: #0A0F1A;
+    border-color: #0A0F1A;
     filter: drop-shadow(4px 4px 12px #0000005e);
 }
 
